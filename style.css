@@ -1,0 +1,95 @@
+input[type=checkbox]{
+    display: none;
+}
+.hamburger{
+    display: none;
+    font-size: 24px;
+    user-select: none;
+    color: white;
+}
+
+ul{
+    list-style-type: none;
+    padding: 5px;
+    margin: 0%;
+    overflow: hidden;
+    background-color:background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);;
+
+}
+li{
+    float: left;
+}
+li a{
+    color:rgb(122, 173, 171);
+    padding-left: 40px;
+    text-decoration: none;
+    display: block;
+    margin: 0%;
+}
+li a:hover{
+    color: orange;
+}
+.rw1{
+    display: flex;
+}
+hr{
+    border: 1px solid rgb(60, 181, 181);
+}
+.menu{
+    font-family:serif;
+}
+.row1{
+    display: flex;
+    margin: 50px;
+}
+.cl1{
+    padding: 40px;
+}
+.cl2{
+    padding: 40px;
+}
+.cl3{
+    padding: 40px;
+}
+.cl4{
+    padding: 40px;
+}
+button{
+    background-color:background: #833AB4;
+ background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(186, 127, 45, 1) 100%);
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.rc{
+    margin: 30px;
+}
+.row2{
+    display: flex;
+}
+.row2 h1,h3{
+    color: orangered;
+}
+@media screen and (max-width:768px){
+    .menu{
+        display: block;
+    }
+    input[type=checkbox]:checked~:menu{
+        display: block;
+    }
+    .hamburger{
+        display: block;
+    }
+    .rw1{
+        display: block;
+    }
+    .row1{
+        display: block;
+    }
+    .row2{
+        display: block;
+    }
+}
+
